@@ -1,0 +1,17 @@
+# Core labs (Python, machine learning modules 1-4 and 6)
+pandas>=2.2
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+openpyxl
+jupyterlab
+
+# GenAI and LLM starter kit
+anthropic
+tabulate
+
+# Optional: machine learning module 5 (deep learning examples)
+# tensorflow
+# transformers

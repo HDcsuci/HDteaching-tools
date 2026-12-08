@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.env
+
+# Files the labs write when you run them
+output.txt
+clean_data.csv
+*.png
+model.pkl
+*.pkl
+*.joblib
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
